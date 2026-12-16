@@ -1,0 +1,8 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/.pcre2-static": true,
+    "**/newchanges": true
+  }
+}
