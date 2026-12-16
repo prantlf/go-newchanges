@@ -15,7 +15,7 @@ import (
 	osutil "github.com/prantlf/go-osutil"
 )
 
-const version = "1.0.0"
+const version = "1.0.1"
 
 const usage = `Updates the changelog file using git log messages.
 
